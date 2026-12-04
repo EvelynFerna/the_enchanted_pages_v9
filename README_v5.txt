@@ -1,0 +1,1 @@
+V5 — Céu de entardecer. Novidades: fundo de céu em degradê com nuvens e estrelas, páginas azul-gelo, fontes Cormorant Garamond / IM Fell English (carregam pela internet; sem conexão usa Georgia), brasão com as 4 casas e "Carpe Diem" na capa, velas flutuantes. Todo o visual novo está em theme.css; mensagens continuam em messages.js. O resto do README.txt continua valendo.

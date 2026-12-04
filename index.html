@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#142943"><meta name="description" content="Um pequeno mundo entre páginas, céu e estrelas."><title>The Enchanted Pages — Carpe Diem</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="refinements.css"></head>
+<body><div class="ambient" aria-hidden="true"></div><header class="top"><button id="home" class="brand" aria-label="Voltar à capa"><span>✦</span> THE ENCHANTED PAGES</button><div class="tools"><button id="music" aria-pressed="false">♫ <span>Música</span></button><button id="lumos" aria-pressed="false">✧ Lumos</button></div></header>
+<main>
+<section id="cover" class="cover-stage"><div class="cover-book"><div class="cover-border"><svg class="crest" viewBox="0 0 100 116" role="img" aria-label="Brasão de Hogwarts com as quatro casas"><defs><clipPath id="sh"><path d="M6 6h88v52c0 30-24 46-44 54C30 104 6 88 6 58z"/></clipPath></defs><g clip-path="url(#sh)"><rect x="6" y="6" width="44" height="52" fill="#8e2a2f"/><rect x="50" y="6" width="44" height="52" fill="#d9a93a"/><rect x="6" y="58" width="44" height="58" fill="#2c6b4a"/><rect x="50" y="58" width="44" height="58" fill="#2b5f93"/></g><path d="M6 6h88v52c0 30-24 46-44 54C30 104 6 88 6 58z" fill="none" stroke="#e5cf93" stroke-width="3.5"/><path d="M50 6v106M6 58h88" stroke="#e5cf93" stroke-width="2.5"/><circle cx="50" cy="58" r="18" fill="#0d1f3a" stroke="#e5cf93" stroke-width="2.5"/><text x="50" y="68" text-anchor="middle" font-size="27" font-family="IM Fell English,Georgia,serif" fill="#f1e3b8">H</text></svg><p class="motto">CARPE DIEM</p><p class="kicker">CORRESPONDÊNCIA ENCANTADA</p><h1>The Enchanted<br><em>Pages</em></h1><div class="cover-art"><img src="assets/castle.svg" alt="Castelo ilustrado sob um céu estrelado"></div><p class="cover-caption">Um pequeno mundo entre páginas e estrelas.</p><button id="open" class="envelope" aria-label="Abrir a carta de entrada"><span class="envelope-address">Entrega especial</span><span class="seal">H</span></button><span class="cover-hint">Toque no selo para abrir</span><div class="cover-ornament bottom">✧ ─── ✦ ─── ✧</div></div></div></section>
+
+<section id="letterStage" class="letter-stage" hidden>
+  <div class="letter-paper">
+    <div class="letter-corner tl" aria-hidden="true">✦</div>
+    <div class="letter-corner tr" aria-hidden="true">✦</div>
+    <div class="letter-corner bl" aria-hidden="true">✧</div>
+    <div class="letter-corner br" aria-hidden="true">✧</div>
+    <p class="kicker">CORRESPONDÊNCIA ESPECIAL</p>
+    <h2 class="letter-title">Uma carta para você</h2>
+    <div class="rule">✧</div>
+    <div id="letterCopy" class="letter-copy"></div>
+    <p class="signature">Com carinho, de Evelyn.</p>
+    <div class="letter-actions">
+      <button id="enterCastle" class="ink-button">Entrar no castelo →</button>
+    </div>
+  </div>
+</section>
+
+<section id="volume" class="volume" hidden><nav class="ribbon" aria-label="Navegação do livro"><button id="mapBtn">⌘ Mapa</button><button id="owl">✉ Coruja</button><button id="collection">✦ <span id="progress">0/7</span></button></nav><div class="book-spread" id="spread"><article class="page left-page" id="leftPage"></article><article class="page right-page" id="rightPage"></article></div><div class="book-bottom"><button id="prev">← Anterior</button><span id="pageNum">I</span><button id="next">Próxima →</button></div></section>
+</main><footer>Carpe Diem <span>✧</span> The Enchanted Pages</footer><dialog id="modal"><button id="close" aria-label="Fechar">×</button><div id="modalContent"></div></dialog><div id="toast" role="status"></div><script src="messages.js"></script><script src="script.js"></script><script>(function(){var c=document.createElement("div");c.className="candles";c.setAttribute("aria-hidden","true");for(var i=0;i<10;i++){var d=document.createElement("i");d.className="fc";d.style.left=(3+i*10.2+(i%3)*1.5)+"%";d.style.top=(14+(i*37%30))+"%";d.style.animationDelay=(-i*0.9)+"s";c.appendChild(d)}document.body.prepend(c)})()</script></body></html>

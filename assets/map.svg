@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Mapa encantado dos terrenos de Hogwarts</title>
+  <desc id="desc">Um mapa antigo com o castelo, torres, jardins, lago e caminhos pontilhados entre locais mágicos.</desc>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#59472f"/><stop offset="1" stop-color="#9a8050"/></linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9ab0ad"/><stop offset="1" stop-color="#6d8b88"/></linearGradient>
+    <pattern id="grain" width="19" height="19" patternUnits="userSpaceOnUse"><path d="M0 4h4m8 8h5M5 17h3" stroke="#816f4d" stroke-opacity=".055" stroke-width=".8"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+  <rect x="9" y="9" width="582" height="582" rx="8" fill="none" stroke="#806b47" stroke-width="2"/>
+  <rect x="17" y="17" width="566" height="566" rx="5" fill="url(#grain)" stroke="#a38d64" stroke-width="1" stroke-dasharray="3 5"/>
+  <g fill="url(#ink)" font-family="Georgia,serif" text-anchor="middle">
+    <text x="300" y="39" font-size="16" letter-spacing="5">HOGWARTS</text>
+    <text x="300" y="57" font-size="9" letter-spacing="3">GROUNDS • SECRET PASSAGES</text>
+  </g>
+  <g fill="none" stroke="#7c6745" stroke-width="1.5" opacity=".84">
+    <path id="mainRoute" d="M286 286 C235 250 170 210 132 202 S92 280 120 405 S220 488 294 497 S440 472 470 438 S470 310 428 282 S478 160 458 113 S354 91 276 96" stroke-dasharray="7 8"><animate attributeName="stroke-dashoffset" values="0;-120" dur="22s" repeatCount="indefinite"/></path>
+    <path d="M286 286 C315 218 370 174 458 113M286 286 C355 275 402 276 428 282" stroke-dasharray="3 8"/>
+    <path d="M120 405 C175 340 220 326 286 286" stroke-dasharray="3 8"/>
+    <path d="M294 497 C320 425 340 355 286 286" stroke-dasharray="3 8"/>
+  </g>
+  <g fill="#8b744d" opacity=".55">
+    <g transform="translate(260 286)"><ellipse rx="3" ry="5" transform="rotate(-24 -3 -4) translate(-4 -2)"/><ellipse rx="3" ry="5" transform="translate(6 5) rotate(22)"/></g>
+    <g transform="translate(240 270)"><ellipse rx="3" ry="5" transform="translate(-4 -2) rotate(-20)"/><ellipse rx="3" ry="5" transform="translate(6 5) rotate(20)"/></g>
+    <g transform="translate(220 255)"><ellipse rx="3" ry="5" transform="translate(-4 -2) rotate(-20)"/><ellipse rx="3" ry="5" transform="translate(6 5) rotate(20)"/></g>
+    <g transform="translate(200 240)"><ellipse rx="3" ry="5" transform="translate(-4 -2) rotate(-20)"/><ellipse rx="3" ry="5" transform="translate(6 5) rotate(20)"/></g>
+  </g>
+  <g stroke="#665338" stroke-width="2" fill="none" stroke-linejoin="round">
+    <!-- Main castle and Great Hall -->
+    <path d="M218 215h165v26h18v75h-18v28H218v-28h-18v-75h18z" fill="#d4c5a2" fill-opacity=".42"/>
+    <path d="M245 194h110v22H245zM260 177h80v17h-80z" fill="#d4c5a2"/>
+    <path d="M264 177v-32l16-17 16 17v32M318 177v-32l16-17 16 17v32" fill="#d4c5a2"/>
+    <path d="M229 215v-22l13-14 13 14v22M352 215v-22l13-14 13 14v22" fill="#d4c5a2"/>
+    <path d="M268 238h64v78h-64zM277 251h18v26h-18zM305 251h18v26h-18zM289 286h24v30h-24z"/>
+    <path d="M200 254h-22v35h22M401 254h24v35h-24M236 343h129" stroke-dasharray="2 3"/>
+    <!-- Library wing -->
+    <path d="M65 162h111v58H65zM78 148h85v14H78zM84 132l17-19 17 19 17-19 17 19" fill="#d4c5a2" fill-opacity=".35"/>
+    <path d="M82 175v33m18-33v33m18-33v33m18-33v33m18-33v33"/>
+    <!-- Astronomy tower -->
+    <path d="M420 81h77v70h-77zM432 81V67h53v14M438 67l22-29 22 29" fill="#d4c5a2" fill-opacity=".4"/>
+    <path d="M438 97h15v19h-15zM465 97h15v19h-15zM455 124h16v27h-16z"/>
+    <!-- Room tower / observatory -->
+    <path d="M238 103h75v45h-75zM250 103V88h51v15M256 88l19-22 19 22" fill="#d4c5a2" fill-opacity=".32"/>
+    <!-- Mirror cloister -->
+    <path d="M399 247h69v70h-69zM410 258h47v47h-47z" fill="#d4c5a2" fill-opacity=".35"/>
+    <path d="M417 264q17-17 34 0v31q-17 17-34 0z"/>
+    <!-- Bottom gardens and greenhouse -->
+    <path d="M400 398q55-22 112 0v68q-57 23-112 0z" fill="#a8b18a" fill-opacity=".28"/>
+    <path d="M414 409l42 45 43-45M414 454h85M456 409v45" stroke-width="1.3"/>
+    <path d="M244 467h100v56H244zM254 455h80v12h-80z" fill="#d4c5a2" fill-opacity=".3"/>
+  </g>
+  <!-- Lake and garden area -->
+  <path d="M57 369q29-32 71-20 36 9 43 47t-32 56q-45 10-77-17-26-28-5-66z" fill="url(#lake)" fill-opacity=".35" stroke="#718579" stroke-width="1.7"/>
+  <path d="M68 389q40-14 84 4M78 411q33-12 69 3" fill="none" stroke="#78948b" stroke-width="1.2" stroke-dasharray="4 5"/>
+  <g stroke="#6d7652" fill="none" stroke-width="1.5">
+    <path d="M78 445q-13-22 0-35 13 13 0 35zm23-3q-12-23 1-35 12 14-1 35zm-44-9q-13-21-1-33 13 14 1 33z"/>
+    <path d="M490 488q-13-23 0-35 13 14 0 35zm25-6q-12-22 0-35 13 13 0 35zm-49 0q-13-22 0-35 13 13 0 35z"/>
+  </g>
+  <!-- Trees and paths -->
+  <g fill="#87906c" fill-opacity=".38" stroke="#71805d" stroke-width="1">
+    <circle cx="68" cy="278" r="12"/><circle cx="94" cy="294" r="10"/><circle cx="58" cy="310" r="9"/>
+    <circle cx="520" cy="190" r="13"/><circle cx="544" cy="211" r="10"/><circle cx="518" cy="226" r="11"/>
+    <circle cx="365" cy="520" r="11"/><circle cx="389" cy="535" r="9"/><circle cx="346" cy="542" r="10"/>
+  </g>
+  <g fill="none" stroke="#8d7954" stroke-width="1.3" stroke-dasharray="2 5">
+    <path d="M175 181q25-30 48-47M376 156q23 23 36 41M174 358q18-12 35-22M344 360q27 23 46 40"/>
+  </g>
+  <!-- Decorative compass -->
+  <g transform="translate(525 525)" stroke="#806b47" fill="none" stroke-width="1.2">
+    <circle r="28"/><circle r="22" stroke-dasharray="2 3"/><path d="M0-23L5 0 0 23-5 0z" fill="#a58e61" fill-opacity=".55"/><path d="M-23 0H23M0-23V23"/>
+    <g fill="#806b47" stroke="none" font-family="Georgia" font-size="9" text-anchor="middle"><text y="-34">N</text><text y="39">S</text></g>
+  </g>
+  <g fill="#806b47" font-family="Georgia" text-anchor="middle" font-size="10" letter-spacing="2"><text x="300" y="565">PASSAGENS • PÁTIOS • SEGREDOS</text></g>
+  <g fill="#806b47"><path d="M28 28l7 5-7 5-7-5zm544 0l7 5-7 5-7-5zM28 562l7 5-7 5-7-5zm544 0l7 5-7 5-7-5z"/></g>
+</svg>

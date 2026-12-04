@@ -1,0 +1,44 @@
+/* V9 — capa sem carta duplicada e virada de página */
+.open-volume{
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px;
+  width:min(250px,80%); min-height:72px; margin:20px auto 7px; padding:11px 20px;
+  border:1px solid #d5bf89; border-radius:3px;
+  color:#f1e5c6; background:linear-gradient(145deg,#365c7b,#142a43 72%);
+  box-shadow:inset 0 0 0 3px #14263b, inset 0 0 0 4px #b99b61, 0 7px 18px #0007;
+  text-transform:uppercase; letter-spacing:2px; transition:transform .35s, box-shadow .35s, filter .35s;
+}
+.open-volume:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 3px #14263b,inset 0 0 0 4px #e0c58d,0 12px 25px #0008;filter:brightness(1.12)}
+.open-volume-mark{font-size:21px;color:#dfc78f;line-height:1}
+.open-volume-label{font:600 12px Georgia,serif;letter-spacing:2.5px}
+.open-volume-sub{font:italic 10px Georgia,serif;letter-spacing:.2px;text-transform:none;color:#c9dbea}
+.open-volume.opening{transform:perspective(900px) rotateY(-24deg) scale(.97);opacity:.2}
+.welcome-copy{max-width:350px;margin:23px auto;text-align:left;font-size:19px;line-height:1.7;color:#59472f}
+.welcome-copy p+p{margin-top:14px}
+.signature span{color:#a88a53;margin-left:5px}
+.book-spread{perspective:2200px;transform-style:preserve-3d;overflow:visible}
+.page-turn-sheet{position:absolute;top:0;bottom:0;width:50%;z-index:8;pointer-events:none;transform-style:preserve-3d;backface-visibility:hidden;filter:drop-shadow(0 3px 8px #4a321c55)}
+.page-turn-sheet:before,.page-turn-sheet:after{content:"";position:absolute;inset:0;border:1px solid #b59a6b;background:linear-gradient(90deg,#c6af83,#efe4cb 15%,#e8d9b9 100%);backface-visibility:hidden}
+.page-turn-sheet:after{transform:rotateY(180deg);background:linear-gradient(90deg,#eadfc7,#f5edda 80%,#bca57a);box-shadow:inset 8px 0 18px #6f573522}
+.page-turn-sheet.forward{left:50%;transform-origin:left center;animation:realPageForward .78s cubic-bezier(.58,.05,.28,.98) both}
+.page-turn-sheet.backward{left:0;transform-origin:right center;animation:realPageBackward .78s cubic-bezier(.58,.05,.28,.98) both}
+@keyframes realPageForward{0%{transform:rotateY(0deg);box-shadow:0 0 0 #0000}38%{box-shadow:-18px 5px 24px #1a243355}100%{transform:rotateY(-180deg);box-shadow:0 0 0 #0000}}
+@keyframes realPageBackward{0%{transform:rotateY(0deg);box-shadow:0 0 0 #0000}38%{box-shadow:18px 5px 24px #1a243355}100%{transform:rotateY(180deg);box-shadow:0 0 0 #0000}}
+/* Patrono: cervo prateado com silhueta legível */
+.patronus{max-width:290px;width:90%;margin:10px auto 2px;color:#6f9fc3;opacity:.2;transform:scale(.93);transition:opacity .65s,transform .65s,filter .65s;}
+.patronus svg.stag-svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 0 4px #d6f3ff55)}
+.patronus .stag-body{fill:#bde7fa16}
+.patronus.summoned{opacity:1;transform:scale(1.04);color:#e0f7ff;filter:drop-shadow(0 0 9px #a9e4ff) drop-shadow(0 0 22px #6cb5e8);animation:stagBreath 2.8s ease-in-out infinite}
+.patronus.summoned .stag-svg{animation:stagReveal .9s ease-out both}
+@keyframes stagBreath{0%,100%{filter:drop-shadow(0 0 7px #a9e4ff) drop-shadow(0 0 16px #6cb5e8)}50%{filter:drop-shadow(0 0 13px #e2f8ff) drop-shadow(0 0 30px #8acdf5)}}
+@keyframes stagReveal{from{opacity:0;transform:translateY(9px) scale(.93)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:760px){.page-turn-sheet{display:none}.book-spread{overflow:hidden}.open-volume{min-height:68px}}
+@media(prefers-reduced-motion:reduce){.open-volume,.page-turn-sheet,.patronus,.patronus .stag-svg{animation:none!important;transition:none!important}}
+@media(max-width:760px){
+  .page-turn-sheet{display:block;width:100%;left:0!important;right:0;transform-origin:center center}
+  .page-turn-sheet.forward{animation:mobilePageForward .68s cubic-bezier(.58,.05,.28,.98) both}
+  .page-turn-sheet.backward{animation:mobilePageBackward .68s cubic-bezier(.58,.05,.28,.98) both}
+}
+@keyframes mobilePageForward{0%{transform:rotateY(0deg)}45%{box-shadow:0 9px 26px #1a243366}100%{transform:rotateY(-180deg)}}
+@keyframes mobilePageBackward{0%{transform:rotateY(0deg)}45%{box-shadow:0 9px 26px #1a243366}100%{transform:rotateY(180deg)}}
+.cover-book.opening{transform:perspective(1300px) rotateY(-18deg) scale(.98);filter:brightness(1.12);transition:transform .42s ease,filter .42s ease}
+@media(max-width:760px){.cover-book.opening{transform:scale(.96) translateY(5px)}}

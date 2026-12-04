@@ -1,0 +1,16 @@
+// EDITE AQUI as mensagens do presente. Não é preciso alterar o HTML.
+// Use aspas duplas; \n separa parágrafos.
+const M = {
+ recipient: "Dear Nicolas,",
+ 
+  intro: "Este pequeno mundo foi preparado para você. Explore sem pressa e descubra cada detalhe.",letter: "Não consegui uma vaga em Hogwarts, então improvisei uma experiência que talvez você goste.\nUm pequeno mundo com algumas coisas que me lembram você e outras que talvez você goste de descobrir. \nSei que não conversamos muito mas mesmo assim, a inspiração pra eu fazer esse site veio do seu instagram, vi que voce gosta de Harry Potter e que gosta de tirar fotos do céu e das paissagens.\nEspero que goste!",
+ candles: ["Dez pontos pela curiosidade!", "Não é permitido levar velas flutuantes para casa.", "Que hoje tenha algo bonito para você se lembrar.", "Uma música boa também é um tipo de magia.", "Sua mesa está reservada."],
+ books: [["Dias barulhentos","Uma música, um céu bonito e um momento de calma."],["Manual dos trouxas","Nunca confie em escadas que mudam de lugar."],["Próximo capítulo","Há histórias que você ainda nem imagina viver."],["Livro proibido","Você abriu um livro proibido. Estou impressionada, mas não surpresa, então saiba que você é especial."],["Pequenas alegrias","As melhores risadas geralmente não têm explicação e alegam o dia."]],
+ stars: ["Que nunca te faltem motivos para olhar para o céu.","Ainda existem lugares que você vai amar conhecer.","Que a lua continue sendo uma desculpa para olhar para cima.","Que venham histórias dignas de guardar."],
+ memories: [["Um lugar","Uma paisagem que dá vontade de guardar para sempre."],["Uma risada","Aquelas risadas que ninguém consegue explicar."],["Um instante","O céu de um fim de tarde."],["O que vem","Uma fotografia que ainda não foi tirada."]],
+ little: [["Céu aberto","Olhe para cima. Há sempre alguma coisa bonita acontecendo.","blue-hills.webp","Céu azul com nuvens e colinas verdes"],["Flores pelo caminho","A beleza aparece nos detalhes mais inesperados.","yellow-blossoms.webp","Flores amarelas entre folhas verdes sob o céu azul"],["Fim de tarde","Alguns instantes parecem pedir para serem guardados.","sunset-lake.webp","Pôr do sol refletido na água tranquila de um lago"],["Entre as árvores","Às vezes, basta mudar o ângulo para encontrar um mundo inteiro.","tree-canopy.webp","Copa de árvores verdes vista de baixo contra o céu azul"]],
+ missions: ["Fotografar um céu diferente","Conhecer um lugar novo","Descobrir uma música que vire favorita","Observar a lua por alguns minutos","Fazer um passeio sem pressa","Rir até perder a hora com os amigos","Encontrar algo bonito onde menos esperava"],
+ mirror: ["Vejo céus que você ainda vai fotografar.","Vejo risadas que ainda não aconteceram.","Vejo lugares que você ainda vai chamar de favoritos.","Vejo capítulos que ainda nem começaram.","Vejo alguém que merece viver coisas bonitas."],
+ owl: "Comunicado urgente: o Ministério da Magia autoriza você a aproveitar o dia. Nenhuma missão obrigatória.",
+ final: "Espero que tenha se divertido explorando esse pequeno mundo.\nFiz isso pensando em você, nas coisas que gosta e em todas as histórias que ainda tem para viver.\nQue nunca te falte um pouquinho de magia e que você saiba que tem o meu carinho. "
+};

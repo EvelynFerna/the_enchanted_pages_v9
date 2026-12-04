@@ -1,0 +1,170 @@
+/* v5 — Céu de entardecer sobre Hogwarts: azul claro, nuvens, ouro suave */
+:root{--ink:#1d3250;--faded:#4d6f93;--paper:#dce9f1;--serif:'Cormorant Garamond','IM Fell English',Georgia,serif;--fell:'IM Fell English','Cormorant Garamond',Georgia,serif}
+body{font-size:18px;background:linear-gradient(180deg,#0b1930 0,#17325a 22%,#4f7fae 52%,#a9cbe4 74%,#f0dcb4 100%) fixed}
+body.lit{background:linear-gradient(180deg,#5f93c4 0,#a9cbe4 45%,#f7eac8 100%) fixed;color:#16304c}
+.ambient{opacity:1;background:
+ radial-gradient(circle at 17% 12%,#fff 0 1px,transparent 2px),radial-gradient(circle at 68% 8%,#e8f1ff 0 1.2px,transparent 2.4px),radial-gradient(circle at 42% 20%,#f5e9c7 0 1px,transparent 2px);background-size:131px 157px,207px 173px,97px 113px}
+.ambient:before,.ambient:after{content:'';position:absolute;left:-30%;width:160%;height:34%;filter:blur(26px);opacity:.5;animation:drift 70s linear infinite alternate;
+ background:radial-gradient(ellipse 14% 40% at 20% 60%,#fff9,transparent),radial-gradient(ellipse 18% 35% at 55% 50%,#ffffff80,transparent),radial-gradient(ellipse 12% 40% at 85% 60%,#fff8,transparent)}
+.ambient:before{top:42%}.ambient:after{top:62%;animation-duration:95s;animation-direction:alternate-reverse;opacity:.4}
+@keyframes drift{to{transform:translateX(14%)}}
+h1,h2,h3,.brand,.ribbon button,.index-list b,.tome b{font-family:var(--fell)}
+h2{letter-spacing:-.2px;font-weight:400;font-size:clamp(30px,3.4vw,50px)}
+.page{background:linear-gradient(165deg,#e8f2f8cc,#cfe0ecd9 60%,#f1e6cbb0),#dce9f1 url('assets/paper.jpg') center/cover;background-blend-mode:normal,normal;box-shadow:inset 0 0 36px #4d6f9344;color:var(--ink)}
+.page:before{border:1px solid #6b8db477;outline:1px solid #c5ac7899;outline-offset:3px}
+.kicker{color:var(--faded)}
+.book-spread{background:#bcd3e4;border-color:#12284a;box-shadow:0 1px 0 2px #c5ac78,0 7px 0 -1px #b9d5ea,0 11px 0 -3px #15294a,0 30px 80px #0b193099}
+.cover-book{background:radial-gradient(ellipse at 50% 20%,#3b6a98,#173459 60%,#0d1f3a);border-color:#c5ac78}
+.cover-border h1{font-family:var(--fell);color:#f1e3b8}
+.cover-border h1 em{color:#c9e2f3}
+.crest{width:96px;height:112px;margin:0 auto 6px;display:block;filter:drop-shadow(0 3px 6px #0009)}
+.motto{font:italic 15px var(--serif);color:#c9e2f3;letter-spacing:3px;margin:2px 0 0}
+.cover-art{border-radius:50% 50% 4px 4px;box-shadow:0 0 40px #b9d5ea55}
+.candles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.fc{position:absolute;width:7px;height:34px;border-radius:2px;background:linear-gradient(90deg,#d9c9a0,#f6ecd0,#cdb98a);animation:bob 6s ease-in-out infinite}
+.fc:before{content:'';position:absolute;left:1px;top:-14px;width:5px;height:13px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:radial-gradient(circle at 50% 75%,#fff6c8,#f5c35a 55%,#f58b2a);box-shadow:0 0 18px 6px #f5c35a66;animation:flick 1.3s ease-in-out infinite alternate}
+@keyframes bob{50%{transform:translateY(-14px)}}@keyframes flick{to{transform:scale(1.15,.9);opacity:.85}}
+main,.top,footer{position:relative;z-index:1}
+footer{font-family:var(--fell);text-align:center;padding:26px;color:#1d3250;letter-spacing:2px}
+@media(max-width:700px){.fc:nth-child(n+7){display:none}body{font-size:16px}}
+.ambient{-webkit-mask-image:linear-gradient(#000 0,#000 30%,transparent 55%);mask-image:linear-gradient(#000 0,#000 30%,transparent 55%)}
+.ambient:before,.ambient:after{-webkit-mask-image:none;mask-image:none}
+.hint,.scene-hint,.map-note,.tiny{color:#3d6086}
+#pageNum{color:#1d3250;font-family:var(--fell);font-size:18px;text-shadow:0 0 8px #fff8}
+.book-bottom button{background:#12284acc;color:#f1e3b8;border-color:#c5ac78}
+.cover-border{min-height:0;padding:16px 24px 14px}.cover-border h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.5px}
+.crest{width:78px;height:92px}.cover-art{height:150px;margin:12px auto 10px}.envelope{margin:12px auto 4px}
+.cover-stage{min-height:0;padding:6px 0 30px}
+.fc{opacity:.9}
+.cover-border:before,.cover-border:after{content:'';width:54px;height:31px;top:7px;left:6px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 30'%3E%3Cg fill='%23f1e3b8' stroke='%23c5ac78' stroke-width='1'%3E%3Cpath d='M20 15C15 5 6 2 1 3c3 5 10 10 19 13z'/%3E%3Cpath d='M32 15c5-10 14-13 19-12-3 5-10 10-19 13z'/%3E%3C/g%3E%3Cg stroke='%23c5ac78' stroke-width='.7' opacity='.8'%3E%3Cpath d='M18 14C13 8 8 6 4 5M17 15C12 11 8 10 5 9'/%3E%3Cpath d='M34 14c5-6 10-8 14-9M35 15c5-4 9-5 12-6'/%3E%3C/g%3E%3Ccircle cx='26' cy='15' r='6.5' fill='%23d9a93a' stroke='%23fff0b8' stroke-width='1.2'/%3E%3Cpath d='M22 13q4-3 8 0' stroke='%23fff0b8' fill='none' stroke-width='1'/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 0 6px #f5c35a88);animation:hov 4s ease-in-out infinite}
+.cover-border:after{left:auto;right:6px;transform:scaleX(-1);animation-delay:-2s}
+@keyframes hov{50%{translate:0 -5px}}
+
+/* v7 — Identidade visual: biblioteca celeste + céu azul de Nick */
+:root{
+  --ink:#20344b;
+  --faded:#58728d;
+  --paper:#e8edf0;
+  --serif:'Cormorant Garamond','IM Fell English',Georgia,serif;
+  --fell:'IM Fell English','Cormorant Garamond',Georgia,serif;
+  --midnight:#101f35;
+  --sky:#b9d7ec;
+  --silver:#dce8ee;
+  --soft-gold:#c8ad76;
+}
+body{
+  background:
+    radial-gradient(ellipse at 50% 12%,#35577b 0,transparent 38%),
+    radial-gradient(ellipse at 50% 76%,#b3cfe0 0,transparent 38%),
+    linear-gradient(180deg,#0d1b30 0%,#1d3858 38%,#789dbb 72%,#d7e2e6 100%) fixed;
+}
+body.lit{
+  background:linear-gradient(180deg,#7299bb 0%,#b7d1e2 48%,#e9e4d6 100%) fixed;
+}
+.ambient{
+  opacity:.52;
+  background-image:
+    radial-gradient(circle at 13% 16%,#fff 0 1px,transparent 2px),
+    radial-gradient(circle at 73% 12%,#eaf6ff 0 1.2px,transparent 2.5px),
+    radial-gradient(circle at 44% 32%,#f5e7c7 0 1px,transparent 2px);
+  background-size:137px 149px,191px 177px,103px 121px;
+}
+.top{padding-top:22px;padding-bottom:14px}
+.brand{color:#e3edf4;letter-spacing:3px;font-size:12px;text-shadow:0 2px 12px #07142688}
+.tools button{border-color:#a9c5d8;color:#eaf3f8;background:#122640aa;backdrop-filter:blur(8px);border-radius:999px}
+.cover-stage{min-height:calc(100svh - 112px);padding:24px 12px 52px}
+.cover-book{
+  width:min(620px,100%);
+  padding:17px 18px 17px 34px;
+  border:1px solid #d0bd8d;
+  border-radius:7px 17px 17px 7px;
+  background:
+    linear-gradient(105deg,#0b192b 0 5%,transparent 8%),
+    radial-gradient(ellipse at 50% 20%,#315779 0,#1b3655 52%,#10233d 100%);
+  box-shadow:
+    inset 13px 0 18px #050d18aa,
+    inset -2px 0 7px #d8e8f022,
+    2px 0 0 #6d8aa0,
+    7px 6px 0 -3px #e5d7b6,
+    12px 10px 0 -6px #8f7953,
+    17px 15px 0 -7px #10223a,
+    0 32px 85px #07142699;
+  transform:perspective(1200px) rotateY(-1.5deg);
+  transition:transform .6s ease,box-shadow .6s ease;
+}
+.cover-book:hover{transform:perspective(1200px) rotateY(0) translateY(-3px);box-shadow:inset 13px 0 18px #050d18aa,0 38px 95px #071426aa}
+.cover-book:before{left:12px;border-color:#9b865f;width:8px;opacity:.85}
+.cover-border{
+  min-height:0;
+  padding:25px clamp(18px,4vw,38px) 22px;
+  border:1px solid #c5ad78;
+  outline:1px solid #c5ad7866;
+  outline-offset:5px;
+  background:
+    radial-gradient(ellipse at 50% 38%,#b9d7ec12,transparent 66%),
+    linear-gradient(135deg,#ffffff08,#07182b18);
+}
+.cover-border:before,.cover-border:after{content:'✧';font-size:26px;color:#e1c98f;top:9px;left:12px;text-shadow:0 0 14px #d6c08a66}
+.cover-border:after{left:auto;right:12px}
+.crest{width:84px;height:98px;margin:0 auto 4px;filter:drop-shadow(0 4px 9px #050d1a88)}
+.motto{font:italic 15px var(--serif);color:#c9e2f3;letter-spacing:4px;margin:1px 0 12px}
+.cover-border .kicker{color:#c3d7e5;letter-spacing:3.2px;font-size:9px;margin-bottom:12px}
+.cover-border h1{
+  font-family:var(--fell);
+  font-size:clamp(42px,6vw,66px);
+  line-height:.92;
+  letter-spacing:-1px;
+  color:#f0e8d5;
+  text-shadow:0 3px 18px #07142699;
+}
+.cover-border h1 em{display:inline-block;margin-top:5px;color:#c6e0f1;font-weight:normal;text-shadow:0 0 22px #a9d4f055}
+.cover-art{
+  width:min(82%,350px);
+  height:174px;
+  margin:19px auto 15px;
+  border:1px solid #d7c28e;
+  outline:1px solid #d7c28e55;
+  outline-offset:4px;
+  border-radius:48% 48% 3px 3px;
+  box-shadow:0 0 0 7px #0d203744,0 12px 30px #06132688,0 0 38px #b9d7ec22;
+  position:relative;
+}
+.cover-art:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#d9eaf022,transparent 55%,#081a2d55);border-radius:inherit}
+.cover-art img{filter:saturate(.82) contrast(1.05);transition:transform 1.2s ease,filter 1.2s ease}
+.cover-book:hover .cover-art img{transform:scale(1.045);filter:saturate(1) contrast(1.06)}
+.cover-caption{font-size:16px;color:#dce8ed;font-style:italic;letter-spacing:.2px;text-shadow:0 2px 9px #071426}
+.envelope{
+  width:190px;height:105px;margin:22px auto 8px;
+  border:1px solid #d0b77e;
+  background:linear-gradient(145deg,#f2e7cd,#cdb98f 65%,#a88c60);
+  box-shadow:0 9px 22px #06142699,0 0 0 4px #142b45,0 0 0 5px #c6ab74;
+  transform:rotate(-2deg);
+}
+.envelope:before{background:linear-gradient(150deg,#f7edda,#c9b184)}
+.envelope:after{background:linear-gradient(0deg,#c5ad7f,#ead9b5)}
+.envelope:hover{transform:translateY(-5px) rotate(0deg) scale(1.035);box-shadow:0 14px 28px #061426aa,0 0 0 4px #142b45,0 0 0 5px #e0c58d}
+.envelope-address{color:#4c3b29;letter-spacing:.5px}
+.seal{
+  background:radial-gradient(circle at 32% 25%,#bd7770,#7e343c 68%,#4c202a);
+  border-color:#c18a78;color:#f5dfc5;
+  box-shadow:inset 0 0 0 3px #6d2934,0 3px 7px #35202a99,0 0 15px #e6c98b33;
+}
+.cover-hint{display:block;color:#c9ddeb;letter-spacing:1.5px;font-size:10px;margin-top:8px;text-transform:uppercase}
+.cover-ornament.bottom{color:#d5bd86;margin-top:14px;letter-spacing:6px}
+.candles .fc{opacity:.58;filter:saturate(.72)}
+footer{color:#dce7ed;text-shadow:0 2px 8px #07142688;letter-spacing:2.5px}
+body.lit footer{color:#253f59;text-shadow:none}
+@media(max-width:700px){
+  .cover-stage{min-height:0;padding:18px 8px 38px}
+  .cover-book{padding:12px 11px 12px 24px;transform:none}
+  .cover-book:hover{transform:translateY(-2px)}
+  .cover-border{padding:21px 13px 18px;outline-offset:3px}
+  .crest{width:70px;height:82px}
+  .motto{font-size:13px;margin-bottom:10px}
+  .cover-art{height:148px;width:84%;margin:16px auto 13px}
+  .cover-caption{font-size:14px}
+  .envelope{width:174px;height:96px;margin-top:19px}
+  .cover-border h1{font-size:clamp(39px,10vw,54px)}
+  .top{padding:12px 13px}
+}
+@media(prefers-reduced-motion:reduce){.cover-book,.cover-art img,.envelope{transition:none}}
